@@ -1,0 +1,12 @@
+# Dados
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambientes virtuais e variáveis de ambiente
+venv/
+.venv/
+.env
